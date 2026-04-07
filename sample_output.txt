@@ -1,0 +1,13 @@
+🔍 Starting Packet Capture...
+
+📦 Packet Captured
+Source IP: 192.168.1.5
+Destination IP: 142.250.183.78
+Protocol: TCP | Port: 443
+----------------------------------------
+
+📦 Packet Captured
+Source IP: 192.168.1.5
+Destination IP: 8.8.8.8
+Protocol: UDP | Port: 53
+----------------------------------------
