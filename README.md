@@ -1,34 +1,25 @@
-# Packet Analyzer (Wireshark Style)
+# Packet Analyzer (Python)
 
-## 🔍 Description
-A Python-based packet analyzer using Scapy to capture and inspect network traffic in real time.
+## 📌 Overview
+A Python-based packet analyzer built using Scapy to capture and inspect network traffic, similar to basic Wireshark functionality.
 
 ## 🚀 Features
-- Captures live network packets
-- Displays source and destination IP
-- Detects protocol (TCP/UDP)
-- Identifies destination ports
-- Real-time packet inspection
+- Captures live network packets  
+- Displays source and destination IP  
+- Supports protocol analysis (TCP, UDP, ICMP)  
+- Provides basic traffic inspection  
 
-## 🛠️ Technologies Used
-- Python
-- Scapy
+## 🧠 Use Case
+- Network monitoring  
+- Traffic analysis  
+- Learning packet-level communication  
 
-## ▶️ Usage
+## 📁 Project Structure
+packet-analyzer-python/
+│── analyzer.py  
+│── README.md  
 
-Run:
-python packet_analyzer.py
-
-(Note: Run terminal as administrator)
-
-## 📊 Sample Output
-See sample_output.txt
-
-## 🎯 Skills Demonstrated
-- Packet Analysis
-- Network Monitoring
-- Protocol Identification
-- Traffic Inspection
-
-## ⚠️ Disclaimer
-This tool is for educational purposes only. Use only on networks you have permission to analyze.
+## ▶️ How to Run
+```bash
+pip install scapy
+python analyzer.py
